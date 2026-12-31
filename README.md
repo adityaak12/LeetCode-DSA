@@ -29,3 +29,15 @@ My C++ LeetCode solutions, synced with GitHub using LeetHub v2 and organized by 
 4. GitHub Actions organizes the folder by its LeetCode topic tags.
 
 Problems with multiple tags are assigned to one primary topic according to the priority list in the organizer script.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/adityaak12/LeetCode-DSA/tree/master/1480-running-sum-of-1d-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/adityaak12/LeetCode-DSA/tree/master/1480-running-sum-of-1d-array) |
+<!---LeetCode Topics End-->
